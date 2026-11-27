@@ -1,12 +1,20 @@
 <p align="center">
-  <img alt="Buvan Sathrock | Full-stack development and machine learning" width="100%" src="https://capsule-render.vercel.app/api?type=rect&amp;height=150&amp;color=0:101C34,100:087F8C&amp;text=Buvan%20Sathrock&amp;fontColor=FFFFFF&amp;fontSize=42&amp;desc=Full-stack%20development%20and%20machine%20learning&amp;descSize=17&amp;descAlignY=76" />
+  <img alt="Buvan Sathrock M | Full-stack development and machine learning" width="100%" src="https://capsule-render.vercel.app/api?type=rect&amp;height=172&amp;color=0:14102B,55:35276F,100:6542A6&amp;text=Buvan%20Sathrock%20M&amp;fontColor=F5F0FF&amp;fontSize=42&amp;desc=Full-stack%20development%20and%20machine%20learning&amp;descSize=17&amp;descAlignY=76" />
 </p>
 
 # Hi, I’m Buvan Sathrock M
 
 I’m a B.Tech. Information Technology student at Sri Sivasubramaniya Nadar College of Engineering (SSN). I’m based in Chennai, India, and build full-stack applications, developer tools, and machine learning projects.
 
-[LinkedIn](https://www.linkedin.com/in/buvan-sathrock-m-816062306) · [Résumé repository](https://github.com/buvan45/buvan_resume) · [All repositories](https://github.com/buvan45?tab=repositories)
+<p align="center">
+  <a href="https://www.linkedin.com/in/buvan-sathrock-m-816062306"><strong>LinkedIn</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/buvan45/buvan_resume"><strong>Résumé</strong></a>
+  &nbsp;·&nbsp;
+  <a href="#featured-projects"><strong>Featured projects</strong></a>
+  &nbsp;·&nbsp;
+  <a href="#project-index"><strong>Project index</strong></a>
+</p>
 
 ## Experience
 
@@ -22,9 +30,11 @@ Built full-stack web applications with Python, Flask, React, MongoDB, and REST A
 
 ## Technical skills
 
-- **Languages and web** · Python, JavaScript, HTML, CSS
-- **Frameworks and data** · React, Flask, FastAPI, scikit-learn, MongoDB, SQLite
-- **Tools and platforms** · Git, GitHub, Docker, Google Cloud, Render
+| Area | Technologies |
+| --- | --- |
+| Languages and web | `Python` `JavaScript` `HTML` `CSS` |
+| Frameworks and data | `React` `Flask` `FastAPI` `scikit-learn` `MongoDB` `SQLite` |
+| Tools and platforms | `Git` `GitHub` `Docker` `Google Cloud` `Render` |
 
 ## Education and credentials
 
