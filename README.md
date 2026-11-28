@@ -7,7 +7,7 @@
 I’m a B.Tech. Information Technology student at Sri Sivasubramaniya Nadar College of Engineering (SSN). I’m based in Chennai, India, and build full-stack applications, developer tools, and machine learning projects.
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/buvan-sathrock-m-816062306"><strong>LinkedIn</strong></a>
+  <a href="https://www.linkedin.com/in/buvan-sathrock/"><strong>LinkedIn</strong></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/buvan45/buvan_resume"><strong>Résumé</strong></a>
   &nbsp;·&nbsp;
